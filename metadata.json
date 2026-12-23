@@ -1,0 +1,6 @@
+{
+  "name": "Deformação de Contornos — Análise Complexa 3D",
+  "description": "Visualizador interativo 3D com fonte grande sobre deformação de contornos, superfícies de Riemann da primitiva, resíduos e cancelamento de ponte com funções prontas e personalizadas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
